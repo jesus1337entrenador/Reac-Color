@@ -1,0 +1,81 @@
+body{
+margin:0;
+font-family:Arial, sans-serif;
+}
+
+#configScreen{
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+height:100vh;
+background:#f2f2f2;
+}
+
+.panel{
+display:flex;
+flex-direction:column;
+gap:15px;
+width:300px;
+}
+
+.panel input,
+.panel select,
+.panel button{
+padding:12px;
+font-size:18px;
+}
+
+#trainingScreen{
+display:none;
+width:100vw;
+height:100vh;
+justify-content:center;
+align-items:center;
+position:relative;
+}
+
+#colorName{
+font-size:64px;
+font-weight:bold;
+color:white;
+text-shadow:2px 2px 4px black;
+}
+
+#timer{
+position:absolute;
+bottom:20px;
+width:100%;
+text-align:center;
+color:white;
+font-size:18px;
+text-shadow:1px 1px 3px black;
+}
+.author{
+    text-align:center;
+    color:#666;
+    font-size:14px;
+    margin-top:10px;
+}
+
+h2{
+    margin-top:-10px;
+    color:#444;
+    font-size:22px;
+    font-weight:normal;
+}
+
+#resultScreen{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    gap:20px;
+}
+
+#resultScreen button{
+    padding:15px 30px;
+    font-size:20px;
+    cursor:pointer;
+}
